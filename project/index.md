@@ -265,7 +265,7 @@ and reviewing the results per iteration ("sprint").
 			<td>Oskar v.Dungern</td>
 			<td>Product Owner, Software Architect</td>
 			<td style="text-align: center;">0.4 FTE</td>
-			<td style="text-align: center;">0.4 FTE</td>
+			<td style="text-align: center;">0.7 FTE</td>
 		</tr>
 		<tr>
 			<td>
@@ -282,7 +282,7 @@ and reviewing the results per iteration ("sprint").
 			<td>Rüdiger Kaffenberger</td>
 			<td>Product Owner, Sponsor</td>
 			<td style="text-align: center;">0.4 FTE</td>
-			<td style="text-align: center;">tbd</td>
+			<td style="text-align: center;"></td>
 		</tr>
 		<tr>
 			<td>
@@ -291,8 +291,18 @@ and reviewing the results per iteration ("sprint").
 			</td>
 			<td>Jose María Alvarez Rodríguez</td>
 			<td>Product Owner, Software Architect, Software Developer</td>
-			<td style="text-align: center;">tbd</td>
-			<td style="text-align: center;">tbd</td>
+			<td style="text-align: center;"></td>
+			<td style="text-align: center;"></td>
+		</tr>
+		<tr>
+			<td>
+				<a href="https://inomic-solutions.com/"
+				   target="_blank">INOMIC GmbH</a>
+			</td>
+			<td>Serkan Arslan</td>
+			<td>Product Owner, Software Architect, Software Developer</td>
+			<td style="text-align: center;"></td>
+			<td style="text-align: center;"></td>
 		</tr>
 		<tr>
 			<td/>
@@ -303,11 +313,12 @@ and reviewing the results per iteration ("sprint").
 		</tr>
 	</tbody>
 </table>
-
+INOMIC-Logo-dark.png
 <div style="float: left; max-width:140px"><a href="https://enso-managers.de" target="_blank"><img src="https://enso-managers.de/assets/logos/enso-m-logo+text-transparent-600x150.png" /></a></div>
 <div style="float: left; max-width:140px"><a href="https://psg-inc.net/" target="_blank"><img src="../assets/logos/logo-psg.jpg" /></a></div>
 <div style="float: left; max-width:70px"><img src="../assets/logos/SE-TREC-Logo.png" /></div>
 <div style="float: left; max-width:140px"><a href="https://kr.uc3m.es/" target="_blank"><img src="../assets/logos/uc3m.jpg" /></a></div>
+<div style="float: left; max-width:140px"><a href="https://inomic-solutions.com/" target="_blank"><img src="../assets/logos/INOMIC-Logo-dark.png" /></a></div>
 <div style="clear:both"></div>
 
 ## Why Open Source ?
