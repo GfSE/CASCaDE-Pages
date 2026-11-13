@@ -313,7 +313,7 @@ and reviewing the results per iteration ("sprint").
 		</tr>
 	</tbody>
 </table>
-INOMIC-Logo-dark.png
+
 <div style="float: left; max-width:140px"><a href="https://enso-managers.de" target="_blank"><img src="https://enso-managers.de/assets/logos/enso-m-logo+text-transparent-600x150.png" /></a></div>
 <div style="float: left; max-width:140px"><a href="https://psg-inc.net/" target="_blank"><img src="../assets/logos/logo-psg.jpg" /></a></div>
 <div style="float: left; max-width:70px"><img src="../assets/logos/SE-TREC-Logo.png" /></div>
